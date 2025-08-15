@@ -1,0 +1,1 @@
+# dio-desafio-QA-testes-manuais-funcionais
